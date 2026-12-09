@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xai-resilient-client"
-version = "0.1.0"
-description = "Zero-dependency Python stdlib client for the xAI Grok API with hard token/USD budget caps, circuit breaker retries, and pre-flight secret redaction."
+version = "0.2.0"
+description = "Zero-dependency Python stdlib client for the xAI Grok API: cross-process budget ledger, reasoning-token accounting, SSE streaming caps, VCR cassette replay, and a doctor self-check."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [{name = "chenqi3366"}]
-keywords = ["xai", "grok", "llm", "stdlib", "circuit-breaker", "budget", "zero-dependencies"]
+keywords = ["xai", "grok", "llm", "stdlib", "circuit-breaker", "budget", "zero-dependencies", "streaming", "cassette", "reasoning-tokens"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",

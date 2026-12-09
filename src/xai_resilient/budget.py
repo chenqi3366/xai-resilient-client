@@ -4,9 +4,9 @@ from __future__ import annotations
 from dataclasses import dataclass
 import threading
 
+from ._exc import BudgetExceededError
 
-class BudgetExceededError(RuntimeError):
-    """Raised before dispatch when cumulative token or USD limits are reached."""
+__all__ = ["BudgetExceededError", "BudgetGuard", "UsageTotals"]
 
 
 @dataclass(frozen=True)
